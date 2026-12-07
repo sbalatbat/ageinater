@@ -4,7 +4,7 @@ let age = document.querySelector("#age");
 let img = document.querySelector("#your-pic");
 let tty = document.querySelector("#your-details");
 
-let ageValue = 22;
+let ageValue = 21;
 let imgs = {
     "normal": "headshot.png",
     "thirty": "shrimp.png", 
