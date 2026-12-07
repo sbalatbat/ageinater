@@ -67,7 +67,8 @@ img {
     > * {
         margin-right: var(--pad-default);
     }
-    > p {
+    > p, a {
         align-self: center;
+        font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
     }
 }
