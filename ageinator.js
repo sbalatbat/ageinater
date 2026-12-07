@@ -70,6 +70,9 @@ function randomGrowText() {
 }
 
 function niceText(idx) {
+    if (idx == nicetxt.length-2) {
+        confetti();
+    }
     return nicetxt[idx];
 }
 
@@ -102,6 +105,7 @@ function older() {
         changeImg("dead");
         print("Achievement: Post-Maintenance");
     } else if (ageValue == 100) {
+        confetti();
         print("Achievement: Bro you didn't have to click that much");
     } else if (ageValue > 50) {
         print(randomDeathText());
