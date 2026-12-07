@@ -1,0 +1,73 @@
+@font-face {
+    font-family: "Glass TTY VT220";
+    src: url(Glass_TTY_VT220.ttf);
+}
+
+:root {
+    --fav-color: red;
+    --accent-txt: white;
+    --tty-color: black;
+    --tty-text: #4AF626;
+    --tty-font: "Glass TTY VT220";
+    --pad-default: 1rem;
+    --border-width: 0.1rem;
+    --border-radius: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 9fr 1fr;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 90vh;
+
+    & article, section {
+        padding: var(--pad-default);
+        margin: var(--pad-default);
+    }
+}
+
+article {
+    background-color: var(--tty-color);
+    color: var(--tty-text);
+    font-family: "Glass TTY VT220";
+    border: var(--border-width) solid var(--tty-color);
+    border-radius: var(--border-radius);
+}
+
+.img-container {
+    width: 50vw;
+    object-fit: contain;
+    justify-content: center;
+    padding: var(--pad-default);
+    border: var(--border-width) solid gray;
+    border-radius: var(--border-radius);
+}
+
+img {
+    width: 100%;
+}
+
+.btn-container {
+    display: flex;
+    padding: var(--pad-default);
+    margin: var(--pad-default);
+    border: var(--border-width) solid gray;
+    border-radius: var(--border-radius);
+    > * {
+        margin-right: var(--pad-default);
+    }
+    > p {
+        align-self: center;
+    }
+}
